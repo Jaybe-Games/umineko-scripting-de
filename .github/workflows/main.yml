@@ -36,7 +36,6 @@ jobs:
           php update-manager/update-manager.php script ciout/de.txt "ciout/de.file" "$LAST_EN" || exit 1
           cp misc/chiru.file ciout
           cp misc/game.hash ciout
-          cp misc/default.cfg ciout
           cd ciout
           zip -qry umineko-de-and-main-scripts_r${BUILD}.zip en.file de.file chiru.file game.hash default.cfg || exit 1
           cd ..
